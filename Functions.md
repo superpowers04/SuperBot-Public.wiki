@@ -11,8 +11,8 @@ File is a string containing the file location to load
 
 ## savejsonfile(File,Contents)
 Loads and parses a JSON file and returns a Table, If an error occurred then it prints the error and returns false along with the error<br>
-1. File is a string containing the file location to load
-2. Contents is a Table or String containing JSON
+1. File: string containing the file location to load
+2. Contents: A Table or String containing JSON to save
 
 ***
 
