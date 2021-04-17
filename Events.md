@@ -1,5 +1,6 @@
 # Events
-Superbot adds some events so you can preform things before the default systems take place
+Superbot adds some events in addition to the [ones Discordia has](https://github.com/SinisterRectus/Discordia/wiki/Events) so you can preform things before the default systems take place
+You can use registerEvent(SCOPE,EVENT,FUNCTION) to register an event
 Currently there's only one event but more are planned
 ## beforeCommand | Passed parameters: Message,Args
 This is triggered before a command is recognised/executed. 
